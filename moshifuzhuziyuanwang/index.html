@@ -1,0 +1,827 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>末世辅助资源网_末世生存物资清单_末世避难所建设指南</title>
+<meta name="description" content="末世辅助资源网汇集末世生存物资清单、避难所建设方案、野外急救手册与幸存者互助情报，为每一位末世求生者提供可靠的资源获取与风险应对参考。">
+<meta name="keywords" content="末世辅助资源网,末世生存物资清单,末世避难所建设指南,末世求生,野外急救手册,幸存者互助">
+<meta name="author" content="末世辅助资源网">
+<meta name="theme-color" content="#1f3a4d">
+<meta property="og:title" content="末世辅助资源网_末世生存物资清单_末世避难所建设指南">
+<meta property="og:description" content="末世辅助资源网汇集末世生存物资清单、避难所建设方案与幸存者互助情报，为末世求生者提供可靠的资源参考。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#1f3a4d;
+  --primary-light:#2f5570;
+  --accent:#e0a13c;
+  --accent-soft:#f3d9a8;
+  --danger:#c0563f;
+  --bg:#eef2f5;
+  --surface:#f7fafc;
+  --text:#1c2b36;
+  --muted:#56707f;
+  --line:#c9d6de;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(28,43,54,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-light);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--primary)}
+h3{font-size:clamp(1.08rem,1.6vw,1.28rem);color:var(--primary-light)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.25em}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#1c2b36;padding:.6em 1em;z-index:999}
+.skip:focus{left:12px;top:12px}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(31,58,77,.97);
+  backdrop-filter:blur(8px);
+  border-bottom:3px solid var(--accent);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;color:#f2f7fa;font-weight:700;font-size:clamp(1.05rem,1.8vw,1.3rem);letter-spacing:.5px}
+.logo:hover{color:var(--accent-soft);text-decoration:none}
+.logo-mark{
+  width:38px;height:38px;flex:0 0 auto;border-radius:10px;
+  background:linear-gradient(135deg,var(--accent),#b9761f);
+  display:grid;place-items:center;color:#182c39;font-size:.9rem;font-weight:800;
+}
+nav.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+nav.main-nav a{
+  display:block;padding:.45em .8em;border-radius:8px;color:#dae7ee;font-size:.95rem;
+  transition:background .25s,color .25s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--primary-light);color:#fff;text-decoration:none}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.search-box{display:flex;align-items:center;background:#fff;border-radius:999px;overflow:hidden;border:2px solid transparent;transition:border-color .25s}
+.search-box:focus-within{border-color:var(--accent)}
+.search-box input{border:0;padding:.45em .9em;font-size:.9rem;width:11rem;outline:none;color:var(--text);background:transparent}
+.search-box button{border:0;background:var(--accent);color:#182c39;font-weight:700;padding:.45em .9em;cursor:pointer;font-size:.88rem;transition:background .25s}
+.search-box button:hover{background:#c9862a}
+.menu-toggle{display:none;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:8px;padding:.4em .7em;font-size:1.1rem;cursor:pointer}
+/* hero */
+.hero{
+  position:relative;color:#f4f9fb;overflow:hidden;
+  background:linear-gradient(115deg,rgba(23,44,58,.93),rgba(31,58,77,.82) 55%,rgba(47,85,112,.7)),url("https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{padding:clamp(3rem,7vw,6rem) 0 clamp(2.6rem,6vw,5rem);max-width:760px}
+.hero .tagline{display:inline-block;background:rgba(224,161,60,.18);border:1px solid var(--accent);color:var(--accent-soft);padding:.25em .9em;border-radius:999px;font-size:.85rem;letter-spacing:1px;margin-bottom:1.1rem}
+.hero h1{color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.35)}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.14rem);color:#dbe7ee;max-width:62ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-block;padding:.7em 1.5em;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .2s,background .25s,color .25s,border-color .25s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:var(--accent);color:#182c39}
+.btn-primary:hover{background:#f0b354;color:#182c39}
+.btn-ghost{background:transparent;color:#f4f9fb;border-color:rgba(244,249,251,.6)}
+.btn-ghost:hover{background:rgba(244,249,251,.15);color:#fff}
+.hero-stats{display:flex;flex-wrap:wrap;gap:2rem;margin-top:2.4rem}
+.hero-stats div{min-width:110px}
+.hero-stats strong{display:block;font-size:clamp(1.4rem,2.6vw,2rem);color:var(--accent-soft)}
+.hero-stats span{font-size:.85rem;color:#c5d6e0}
+/* sections */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.section-head{max-width:720px;margin-bottom:2rem}
+.section-head p{color:var(--muted)}
+/* cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 4px 14px rgba(28,43,54,.06);
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--accent)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.2rem 1.25rem 1.4rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{margin-bottom:.45em}
+.card-body p{color:var(--muted);font-size:.94rem;flex:1}
+.card-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.9rem}
+.tag{font-size:.76rem;background:var(--accent-soft);color:#5d4212;border-radius:999px;padding:.18em .75em}
+/* supply table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.92rem}
+caption{text-align:left;padding:1rem 1.2rem .4rem;font-weight:700;color:var(--primary)}
+th,td{padding:.8em 1.1em;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:var(--primary);color:#eaf2f7;font-weight:600;font-size:.88rem;letter-spacing:.5px}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even){background:rgba(201,214,222,.18)}
+tfoot td{background:rgba(224,161,60,.12);color:#5d4212;font-size:.86rem}
+/* filter chips */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--surface);color:var(--primary-light);
+  border-radius:999px;padding:.4em 1.1em;cursor:pointer;font-size:.88rem;font-weight:600;
+  transition:background .22s,color .22s,border-color .22s;
+}
+.chip:hover{border-color:var(--accent);color:var(--primary)}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+.no-result{padding:1.5rem;text-align:center;color:var(--muted);display:none}
+/* detail block */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.checklist{list-style:none;padding:0}
+.checklist li{position:relative;padding-left:1.9em;margin-bottom:.7em;color:var(--muted)}
+.checklist li::before{content:"✔";position:absolute;left:0;top:0;color:var(--accent);font-weight:700}
+/* interaction card */
+.action-row{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1rem}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.4em;border:1px solid var(--line);background:var(--surface);
+  color:var(--primary-light);border-radius:999px;padding:.5em 1.15em;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:background .22s,color .22s,border-color .22s,transform .2s;
+}
+.act-btn:hover{border-color:var(--accent);transform:translateY(-1px)}
+.act-btn.active{background:var(--accent);border-color:var(--accent);color:#182c39}
+.act-btn:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px}
+/* FAQ */
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.9rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1.05em 1.3em;
+  font-size:1rem;font-weight:700;color:var(--primary);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:rgba(224,161,60,.08)}
+.faq-q .indicator{color:var(--accent);font-size:1.2rem;transition:transform .25s;flex:0 0 auto}
+.faq-q[aria-expanded="true"] .indicator{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--muted)}
+.faq-a-inner{padding:0 1.3em 1.2em}
+/* comments */
+.comment-tools{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.comment-list{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.comment-list li{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem}
+.comment-head{display:flex;justify-content:space-between;gap:1rem;font-size:.86rem;color:var(--muted);margin-bottom:.35rem}
+.comment-head strong{color:var(--primary)}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--primary);color:#f4f9fb;padding:.8em 1.5em;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:300;
+  border-left:4px solid var(--accent);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* back to top */
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--primary);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .3s,background .25s;z-index:200;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent);color:#182c39}
+/* footer */
+footer.site{background:var(--primary);color:#c9dbe5;padding:clamp(2.4rem,5vw,3.6rem) 0 1.5rem;margin-top:1rem}
+footer.site h3{color:var(--accent-soft);font-size:1rem;margin-bottom:.8em}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.5em}
+footer.site a{color:#c9dbe5;font-size:.92rem}
+footer.site a:hover{color:var(--accent-soft)}
+.foot-bottom{border-top:1px solid rgba(201,219,229,.25);margin-top:2.2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#8fa9b9}
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,28,37,.72);display:none;place-items:center;z-index:400;padding:1rem;
+}
+.modal-mask.open{display:grid}
+.modal{background:var(--surface);border-radius:var(--radius);max-width:520px;width:100%;padding:2rem 1.8rem;box-shadow:var(--shadow);position:relative;border-top:5px solid var(--accent)}
+.modal h3{margin-bottom:.6em}
+.modal p{color:var(--muted);font-size:.94rem}
+.modal .close{position:absolute;top:.7rem;right:.8rem;border:0;background:transparent;font-size:1.4rem;cursor:pointer;color:var(--muted);line-height:1}
+.modal .close:hover{color:var(--danger)}
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .search-box input{width:8.5rem}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-block}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--primary);border-bottom:3px solid var(--accent);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  nav.main-nav.open{max-height:24rem}
+  nav.main-nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.15rem}
+  nav.main-nav a{padding:.7em .9em}
+  .nav-wrap{flex-wrap:wrap}
+  .nav-tools{order:3;width:100%;justify-content:space-between}
+  .search-box{flex:1}
+  .search-box input{width:100%}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-inner{padding-top:2.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="末世辅助资源网首页">
+      <span class="logo-mark" aria-hidden="true">末</span>
+      末世辅助资源网
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#supplies">物资清单</a></li>
+        <li><a href="#shelter">避难所建设</a></li>
+        <li><a href="#medical">野外急救</a></li>
+        <li><a href="#intel">情报互助</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box" role="search">
+        <input type="search" id="siteSearch" placeholder="搜索资源关键词" aria-label="站内搜索资源关键词">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <span class="tagline">资源索引 · 生存准备 · 互助情报</span>
+      <h1 id="heroTitle">末世辅助资源网：把每一份生存准备都落到可执行的清单里</h1>
+      <p class="lead">当秩序不再稳定，可靠的信息本身就是稀缺资源。末世辅助资源网整理末世生存物资清单、避难所建设要点、野外急救流程与幸存者互助情报，帮助你在缺少外援的环境里做出更稳妥的判断。我们不承诺万能，只提供可验证、可复用、可传递的求生参考。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#supplies">查看物资清单</a>
+        <a class="btn btn-ghost" href="#shelter">了解避难所方案</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>186</strong><span>类生存物资条目</span></div>
+        <div><strong>42</strong><span>套避难所改造方案</span></div>
+        <div><strong>1,200+</strong><span>条幸存者互助记录</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUPPLIES -->
+  <section id="supplies" aria-labelledby="suppliesTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="suppliesTitle">末世生存物资清单：先保命，再求稳</h2>
+        <p>末世辅助资源网把所有资源按“水、食、药、能源、工具、防护”六类归档。清单不求多，只求在断供、断电、断路的情况下仍能维持基础生存。以下条目可直接打印成纸质卡随身携带，避免过度依赖电子设备。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="物资类别筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="水" aria-pressed="false">水源</button>
+        <button class="chip" data-filter="食" aria-pressed="false">食物</button>
+        <button class="chip" data-filter="药" aria-pressed="false">医疗</button>
+        <button class="chip" data-filter="能源" aria-pressed="false">能源</button>
+        <button class="chip" data-filter="工具" aria-pressed="false">工具</button>
+      </div>
+
+      <div class="grid grid-3" id="supplyGrid">
+        <article class="card" data-cat="水">
+          <img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=800&q=70" alt="末世生存物资清单中的净水器与储水容器" loading="lazy">
+          <div class="card-body">
+            <h3>净水与储水组合</h3>
+            <p>每人每日至少 3 升饮用水。建议配置折叠水袋、陶瓷滤芯与消毒片三件套，并对不明水源先沉淀、再过滤、后消毒，三级处理后才可饮用。</p>
+            <div class="card-tags"><span class="tag">水</span><span class="tag">三级处理</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="食">
+          <img src="https://images.unsplash.com/photo-1607349913338-fca6f7fc42d0?auto=format&fit=crop&w=800&q=70" alt="末世生存物资清单中的压缩口粮与罐头储备" loading="lazy">
+          <div class="card-body">
+            <h3>高热量口粮储备</h3>
+            <p>压缩饼干、罐头、脱水蔬菜与坚果按 4:3:2:1 搭配，常温可存放十二个月以上。优先选择无需加热即可入口的品类，降低能源依赖。</p>
+            <div class="card-tags"><span class="tag">食</span><span class="tag">免加热</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="药">
+          <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=800&q=70" alt="野外急救包中的止血带、敷料与常用药品" loading="lazy">
+          <div class="card-body">
+            <h3>野外急救包配置</h3>
+            <p>止血带、无菌敷料、碘伏、退热药与口服补液盐是核心五件。急救包每三个月检查一次有效期，并同步更新使用说明卡片。</p>
+            <div class="card-tags"><span class="tag">药</span><span class="tag">三个月复检</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="能源">
+          <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=800&q=70" alt="避难所屋顶的便携太阳能板与储能电池" loading="lazy">
+          <div class="card-body">
+            <h3>便携能源方案</h3>
+            <p>折叠太阳能板配磷酸铁锂储能电源，可在日均四小时光照下维持照明与通信。能源优先级依次为通信、照明、医疗设备、加热。</p>
+            <div class="card-tags"><span class="tag">能源</span><span class="tag">优先级供电</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="工具">
+          <img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=800&q=70" alt="末世求生工具包中的多功能刀、绳索与手摇电筒" loading="lazy">
+          <div class="card-body">
+            <h3>多功能工具包</h3>
+            <p>折刀、伞绳、胶带、手摇电筒与打火石构成基础工具链。工具原则是“一物多用、可维修、不依赖电力”，越简单越可靠。</p>
+            <div class="card-tags"><span class="tag">工具</span><span class="tag">一物多用</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="工具">
+          <img src="https://images.unsplash.com/photo-1601042879364-f3947d3f9c16?auto=format&fit=crop&w=800&q=70" alt="用防水布加固的临时避难所入口防护" loading="lazy">
+          <div class="card-body">
+            <h3>临时遮蔽与防护</h3>
+            <p>防水布、绑带、护目镜与口罩用于快速搭建临时遮蔽。防护物资应按家庭人数两倍储备，便于与邻里交换或支援他人。</p>
+            <div class="card-tags"><span class="tag">工具</span><span class="tag">两倍冗余</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="table-wrap" style="margin-top:2rem">
+        <table>
+          <caption>重点物资储备参考表（以单人 30 天为基准）</caption>
+          <thead>
+            <tr><th scope="col">类别</th><th scope="col">代表物资</th><th scope="col">建议存量</th><th scope="col">保存要点</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>饮用水</td><td>瓶装水、折叠水袋</td><td>90 升以上</td><td>避光、避高温，每季度轮换</td></tr>
+            <tr><td>主粮</td><td>压缩饼干、米面</td><td>15 公斤</td><td>干燥密封，防鼠防潮</td></tr>
+            <tr><td>医疗</td><td>止血带、补液盐</td><td>双份配置</td><td>定期核对有效期</td></tr>
+            <tr><td>能源</td><td>储能电源、燃料</td><td>可支撑 7 天</td><td>远离火源，单独存放</td></tr>
+          </tbody>
+          <tfoot>
+            <tr><td colspan="4">提示：末世生存物资清单应根据家庭成员、居住环境与撤离路线动态调整，任何固定数值都只是起点。</td></tr>
+          </tfoot>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHELTER -->
+  <section id="shelter" aria-labelledby="shelterTitle" style="background:#e4ebf0">
+    <div class="container">
+      <div class="split">
+        <div>
+          <h2 id="shelterTitle">末世避难所建设指南：选址比改造更重要</h2>
+          <p>末世辅助资源网在多份幸存者记录中发现，真正影响避难所存续时间的往往不是墙体厚度，而是选址逻辑。优先靠近可控水源、远离主干道与密集建筑、具备两个以上撤离方向的场所，通常比孤立的坚固建筑更安全。</p>
+          <ul class="checklist">
+            <li>水源可步行十五分钟内抵达，并保留至少一处备用取水点。</li>
+            <li>出入口不少于两个，主通道与应急通道分离，避免被单一方向阻断。</li>
+            <li>通风与排烟独立设计，密闭空间必须配置一氧化碳预警装置。</li>
+            <li>储存区与休息区物理分隔，物资集中堆放便于清点与转移。</li>
+            <li>设置无声联络信号，如灯光、绳结或地面标记，减少声音暴露。</li>
+          </ul>
+          <p>避难所改造顺序建议为：先封闭可被破坏的窗口与薄弱墙体，再建立空气与饮水循环，最后完善储物、照明与卫生分区。每一步都应留下可逆的拆卸方案，方便随时转移。</p>
+          <div class="action-row">
+            <button class="act-btn" data-like="shelter"><span aria-hidden="true">👍</span> 有用 <span class="like-num">128</span></button>
+            <button class="act-btn" data-fav="shelter"><span aria-hidden="true">☆</span> 收藏指南</button>
+            <button class="act-btn" data-copy="shelter">复制本段链接</button>
+            <button class="act-btn" data-share="shelter">分享提示</button>
+          </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=70" alt="末世避难所建设指南中的独立建筑与备用撤离通道示意" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- MEDICAL -->
+  <section id="medical" aria-labelledby="medicalTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="medicalTitle">野外急救手册：先控制风险，再处理伤口</h2>
+        <p>在救援不可预期的环境里，野外急救手册的价值在于把复杂判断拆成顺序明确的动作。末世辅助资源网整理了一套“评估—止血—固定—保温—转运”的五步流程，适用于大多数常见创伤。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&w=800&q=70" alt="野外急救手册中的现场安全评估与伤情判断" loading="lazy">
+          <div class="card-body">
+            <h3>第一步：现场评估</h3>
+            <p>先确认自身与伤者所处环境是否安全，再判断意识、呼吸与出血情况。任何急救动作都应在可控环境下进行，避免二次受伤。</p>
+            <div class="card-tags"><span class="tag">评估</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1603398938378-e54eab446dde?auto=format&fit=crop&w=800&q=70" alt="野外急救手册中的加压止血与绷带包扎示范" loading="lazy">
+          <div class="card-body">
+            <h3>第二步：止血与包扎</h3>
+            <p>直接加压是最有效的初步止血方式，必要时使用止血带并记录时间。包扎后持续观察末梢循环，避免过紧导致组织损伤。</p>
+            <div class="card-tags"><span class="tag">止血</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=800&q=70" alt="野外急救手册中的骨折固定与保温转运准备" loading="lazy">
+          <div class="card-body">
+            <h3>第三步：固定与保温</h3>
+            <p>疑似骨折应先固定再移动，保温可显著降低伤者体能消耗。转运前明确路线、同行人数与备用通信方式，避免中途失联。</p>
+            <div class="card-tags"><span class="tag">固定</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTEL / 互助 -->
+  <section id="intel" aria-labelledby="intelTitle" style="background:#e4ebf0">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="intelTitle">幸存者互助情报：让资源流动起来</h2>
+        <p>末世辅助资源网始终认为，孤立求生不是长期方案。互助情报板块记录物资交换、技能共享与安全路线提示，所有记录均需双人以上交叉确认后才进入公开索引，减少误导。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="幸存者互助情报中的物资交换与技能共享场景" loading="lazy">
+          <div class="card-body">
+            <h3>技能交换优先于物资交换</h3>
+            <p>净水、缝合、机械维修、无线电调频等技能，在长期生存中比单次物资援助更有价值。建议建立技能清单，按能力而非按物资数量进行匹配。</p>
+            <div class="card-tags"><span class="tag">技能共享</span><span class="tag">互助</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=900&q=70" alt="末世求生安全路线与野外信号标记情报" loading="lazy">
+          <div class="card-body">
+            <h3>安全路线与信号标记</h3>
+            <p>路线情报应包含通行时间、暴露风险与备用绕行方案。地面标记、布条与绳结信号需约定含义并定期更新，防止被误读或利用。</p>
+            <div class="card-tags"><span class="tag">路线</span><span class="tag">标记</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="action-row" style="margin-top:1.8rem">
+        <button class="act-btn" data-like="intel"><span aria-hidden="true">👍</span> 有用 <span class="like-num">96</span></button>
+        <button class="act-btn" data-fav="intel"><span aria-hidden="true">☆</span> 收藏情报</button>
+        <button class="act-btn" data-copy="intel">复制本段链接</button>
+        <button class="act-btn" id="contributeBtn">投稿入口</button>
+        <button class="act-btn" id="reportBtn">举报反馈</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faqTitle">常见疑问：关于末世准备的理性回答</h2>
+        <p>以下问题来自末世辅助资源网的读者留言与线下交流记录，回答尽量保持克制，不夸大风险，也不制造焦虑。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">末世生存物资清单需要一次性备齐吗？<span class="indicator" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><div class="faq-a-inner">不需要。建议按“两周基础包—一个月扩展包—季度轮换包”逐步完成。一次性囤积容易造成浪费，也难以根据实际情况调整。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">城市公寓还能做避难所改造吗？<span class="indicator" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><div class="faq-a-inner">可以，但重点应放在储物分区、饮水储备与应急通道规划，而不是大幅度结构改动。公寓的优势是墙体与管线成熟，劣势是出入口单一，需要额外规划撤离路线。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">没有医疗背景也能使用野外急救手册吗？<span class="indicator" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><div class="faq-a-inner">可以，但应严格按手册流程操作，并优先处理止血、呼吸与保温三类可致命问题。复杂处理应交由具备经验的人员，手册的价值是减少慌乱中的误判。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">互助情报如何判断可信度？<span class="indicator" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><div class="faq-a-inner">至少需要两条独立来源相互印证，并注明记录时间与观察条件。单一来源的信息只作为线索，不作为行动依据。</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMENTS -->
+  <section id="comments" aria-labelledby="commentsTitle" style="background:#e4ebf0">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="commentsTitle">互助留言：来自准备者的经验补充</h2>
+        <p>留言区用于补充清单细节与实地经验。末世辅助资源网会对明显失真的内容做折叠处理，保留可复用的部分。</p>
+      </div>
+      <div class="comment-tools">
+        <button class="act-btn" id="expandComments" aria-expanded="false">展开全部留言（4）</button>
+        <button class="act-btn" data-copy="comments">复制留言页链接</button>
+      </div>
+      <ul class="comment-list" id="commentList">
+        <li>
+          <div class="comment-head"><strong>夜行补给队</strong><span>2026-11-18</span></div>
+          <p>补充一点：净水片在高浊度水里效果会打折，先沉淀再过滤这一步真的不能省。我们队现在把纱布和活性炭分开装，现场处理更快。</p>
+        </li>
+        <li>
+          <div class="comment-head"><strong>北坡仓库</strong><span>2026-11-25</span></div>
+          <p>避难所通风这块吃过亏，密闭房间烧炭差点出事。后来加了一氧化碳预警和独立排烟口，才敢在里面过夜。</p>
+        </li>
+        <li class="extra-comment" hidden>
+          <div class="comment-head"><strong>老周修机</strong><span>2026-11-28</span></div>
+          <p>工具包我建议加一卷自粘硅胶带，修水管、缠手柄、临时固定都好用，比普通胶带耐温。</p>
+        </li>
+        <li class="extra-comment" hidden>
+          <div class="comment-head"><strong>林间三号点</strong><span>2026-12-01</span></div>
+          <p>互助情报最好写清楚观察时间，同一段路白天和夜里差别很大。我们上个月就因为没写时间白跑一趟。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>末世辅助资源网</h3>
+        <p style="font-size:.9rem">面向求生准备者的资源索引与互助平台，持续整理末世生存物资清单、避难所建设方案与野外急救手册，帮助每一位准备者把风险想在前头。</p>
+      </div>
+      <div>
+        <h3>资源导航</h3>
+        <ul>
+          <li><a href="#supplies">末世生存物资清单</a></li>
+          <li><a href="#shelter">末世避难所建设指南</a></li>
+          <li><a href="#medical">野外急救手册</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>互助板块</h3>
+        <ul>
+          <li><a href="#intel">幸存者互助情报</a></li>
+          <li><a href="#comments">互助留言</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于本站</h3>
+        <ul>
+          <li>内容更新：2026 年 12 月</li>
+          <li>资源索引持续维护</li>
+          <li>信息仅供参考与交流</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 末世辅助资源网 · 理性准备，互助共存</span>
+      <span>本页内容为资源整理与经验参考，请结合实际情况判断</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"末世辅助资源网",
+  "alternateName":"末世生存资源索引平台",
+  "description":"末世辅助资源网整理末世生存物资清单、避难所建设指南、野外急救手册与幸存者互助情报，为求生准备者提供可靠的资源参考。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-03",
+  "publisher":{
+    "@type":"Organization",
+    "name":"末世辅助资源网"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* ---------- 搜索前端过滤 ---------- */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var supplyGrid = document.getElementById('supplyGrid');
+  var supplyCards = Array.prototype.slice.call(supplyGrid.querySelectorAll('.card'));
+
+  function runSearch(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var hit = 0;
+    var allChips = document.querySelectorAll('.chip');
+    allChips.forEach(function(c){ c.setAttribute('aria-pressed', c.dataset.filter === 'all' ? 'true' : 'false'); });
+    supplyCards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = !kw || text.indexOf(kw) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) hit++;
+    });
+    if(!kw){
+      showToast('已显示全部资源条目');
+    }else if(hit === 0){
+      showToast('未找到与“' + searchInput.value.trim() + '”相关的资源，试试“水”“急救”“能源”');
+    }else{
+      showToast('找到 ' + hit + ' 条与“' + searchInput.value.trim() + '”相关的资源');
+    }
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ runSearch(); }
+  });
+
+  /* ---------- 标签筛选 ---------- */
+  var chips = document.querySelectorAll('.chip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.dataset.filter;
+      var visible = 0;
+      supplyCards.forEach(function(card){
+        var ok = (f === 'all') || card.dataset.cat === f;
+        card.style.display = ok ? '' : 'none';
+        if(ok) visible++;
+      });
+      showToast(f === 'all' ? '已显示全部资源条目' : '已筛选：' + chip.textContent + '，共 ' + visible + ' 条');
+      if(searchInput.value.trim()){ searchInput.value = ''; }
+    });
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var active = btn.classList.toggle('active');
+      numEl.textContent = active ? n + 1 : Math.max(0, n - 1);
+      showToast(active ? '已标记为有用，感谢反馈' : '已取消标记');
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      var label = btn.textContent.replace('☆','').replace('★','').trim();
+      btn.innerHTML = (on ? '<span aria-hidden="true">★</span> ' : '<span aria-hidden="true">☆</span> ') + label;
+      showToast(on ? '已收藏到本地列表' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var anchor = btn.dataset.copy;
+      var url = window.location.href.split('#')[0] + '#' + anchor;
+      function done(){ showToast('链接已复制：' + url); }
+      function fallback(){
+        try{
+          var ta = document.createElement('textarea');
+          ta.value = url;
+          ta.setAttribute('readonly','');
+          ta.style.position = 'fixed';
+          ta.style.left = '-9999px';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          done();
+        }catch(err){
+          showToast('复制失败，请手动复制地址栏链接');
+        }
+      }
+      if(navigator.clipboard && window.isSecureContext){
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      }else{
+        fallback();
+      }
+    });
+  });
+
+  /* ---------- 分享提示 ---------- */
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var data = { title: document.title, text: '末世辅助资源网：可执行的生存准备参考', url: window.location.href };
+      if(navigator.share){
+        navigator.share(data).then(function(){
+          showToast('分享成功，感谢扩散可靠信息');
+        }).catch(function(){ showToast('已取消分享'); });
+      }else{
+        showToast('当前浏览器不支持直接分享，可复制链接后手动发送');
+      }
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        other.setAttribute('aria-expanded','false');
+        other.nextElementSibling.style.maxHeight = null;
+      });
+      if(!expanded){
+        q.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- 评论展开 ---------- */
+  var expandBtn = document.getElementById('expandComments');
+  expandBtn.addEventListener('click', function(){
+    var extras = document.querySelectorAll('.extra-comment');
+    var open = expandBtn.getAttribute('aria-expanded') === 'true';
+    extras.forEach(function(li){ li.hidden = open; });
+    expandBtn.setAttribute('aria-expanded', open ? 'false' : 'true');
+    expandBtn.textContent = open ? '展开全部留言（4）' : '收起部分留言';
+    showToast(open ? '已收起部分留言' : '已展开全部 4 条留言');
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    mask.classList.add('open');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ mask.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('contributeBtn').addEventListener('click', function(){
+    openModal('投稿入口', '欢迎补充实地经验、物资替换方案或路线观察记录。请附上记录时间、地点特征与至少一条可交叉验证的细节，便于末世辅助资源网整理后进入公开索引。');
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('举报反馈', '如发现信息失真、来源不明或存在安全风险，请说明具体段落与判断依据。我们会在核对后折叠或修订相关内容，并保留你的反馈记录。');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+    showToast('已回到页面顶部');
+  });
+
+  /* ---------- 资源列表隐藏态复位（防止筛选后搜索错位） ---------- */
+  window.addEventListener('resize', function(){
+    if(window.innerWidth > 768 && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰ 菜单';
+    }
+  });
+})();
+</script>
+</body>
+</html>
